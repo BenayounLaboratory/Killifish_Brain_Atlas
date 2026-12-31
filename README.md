@@ -4,9 +4,9 @@ Scripts for the manuscript:
 
 "An atlas of brain aging in African turquoise killifish reveals a conserved signature of increased glucocorticoid signaling in vertebrate brain aging"
 
-Rapheal G. Williams, Aaron J.J. Lemus, Bryan B. Teefy, Evelyn H. Lee, Rajyk Bhala, Minhoo Kim, Hengyu Zhou, Ari Adler, Atul Kashyap, George Cardenas, Steven A. McCarroll, John Tower, Bérénice A. Benayoun
+Rapheal G. Williams, Aaron J.J. Lemus, Bryan B. Teefy, Evelyn H. Lee, Rajyk Bhala, Minhoo Kim, Hengyu Zhou, Ari Adler, Atul Kashyap, George Cardenas, Sijia Li, Steven A. McCarroll, John Tower, Bérénice A. Benayoun.
 
-(biorXiv preprint at: https://www.biorxiv.org/content/10.64898/2026.04.09.717549v1)
+biorXiv preprint is available at: https://www.biorxiv.org/content/10.64898/2026.04.09.717549v1
 
 
 This code is arranged into thematic subfolders based on performed analyses:
