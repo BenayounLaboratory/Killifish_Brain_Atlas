@@ -9,13 +9,13 @@ Rapheal G. Williams, Aaron J.J. Lemus, Bryan B. Teefy, Evelyn H. Lee, Rajyk Bhal
 (biorXiv preprint at: https://www.biorxiv.org/content/10.64898/2026.04.09.717549v1)
 
 
-This code is arranged into thematic subfolders:
+This code is arranged into thematic subfolders based on performed analyses:
 
 	- 1_Genetic_variation
 	- 2_snRNAseq
 	- 3_snATACseq
 	- 4_Bulk_ATACseq
-	- 5_RNAscope_quantifications
+	- 5_Microscopy_quantifications
 	- 6_Augur_prioritization
 	- 7_Functional_enrichment_Analyses
 	- 8_TF_activity_conservation
